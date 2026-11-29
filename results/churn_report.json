@@ -1,0 +1,23 @@
+{
+  "n": 7032,
+  "churn_rate": 0.266,
+  "models": {
+    "logistic_balanced": {
+      "roc_auc": 0.844,
+      "pr_auc": 0.648,
+      "brier": 0.1371,
+      "top_decile_lift": 2.82,
+      "ev_threshold": 0.62,
+      "ev_savings_on_test": 5200.0
+    },
+    "hist_gradient_boosting": {
+      "roc_auc": 0.839,
+      "pr_auc": 0.657,
+      "brier": 0.1378,
+      "top_decile_lift": 2.9,
+      "ev_threshold": 0.555,
+      "ev_savings_on_test": 7100.0
+    }
+  },
+  "chosen_model": "hist_gradient_boosting"
+}
